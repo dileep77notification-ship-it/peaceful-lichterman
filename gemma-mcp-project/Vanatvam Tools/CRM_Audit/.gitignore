@@ -1,0 +1,7 @@
+audit_state/
+reports/
+service_account.json
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
