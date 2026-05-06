@@ -25,8 +25,15 @@ GOOGLE_DRIVE_FOLDER_ROOT: str = os.getenv("GOOGLE_DRIVE_FOLDER_ROOT", "Vanatvam 
 COMPOSIO_ENTITY_ID = "pg-test-jZ2QMuqfQrOLMUtiD18vqz5lI7X5uJzo"
 ZOHO_MODULE = "Pipelines"
 
-# [uncertain: exact Composio action name for Zoho Bigin record search — adjust if SDK differs]
-ZOHO_SEARCH_ACTION = "ZOHO_BIGIN_SEARCH_RECORDS"
+ZOHO_GET_RECORDS_ACTION = "ZOHO_BIGIN_GET_RECORDS"
+
+# Fields to retrieve from Zoho Bigin — adjust to match actual field API names in your org
+# [uncertain: exact field names in your Zoho Bigin Pipelines module]
+ZOHO_FIELDS = (
+    "id,Deal_Name,Stage,Owner,Account_Name,Amount,"
+    "Modified_Time,Created_Time,Last_Activity_Time,"
+    "Category,Lead_Category,Description"
+)
 
 SLA_RULES: list[dict] = [
     {
